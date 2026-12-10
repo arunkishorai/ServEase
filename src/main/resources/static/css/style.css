@@ -1,0 +1,14 @@
+body {
+    background: #f5f7fb;
+    color: #182230;
+}
+.card {
+    border-radius: 14px;
+}
+.navbar-brand {
+    letter-spacing: .3px;
+}
+.table th {
+    white-space: nowrap;
+    font-size: .88rem;
+}
